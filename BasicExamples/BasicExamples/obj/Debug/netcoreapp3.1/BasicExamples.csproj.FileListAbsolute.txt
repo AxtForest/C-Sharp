@@ -1,0 +1,13 @@
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\bin\Debug\netcoreapp3.1\BasicExamples.exe
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\bin\Debug\netcoreapp3.1\BasicExamples.deps.json
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\bin\Debug\netcoreapp3.1\BasicExamples.runtimeconfig.json
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\bin\Debug\netcoreapp3.1\BasicExamples.runtimeconfig.dev.json
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\bin\Debug\netcoreapp3.1\BasicExamples.dll
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\bin\Debug\netcoreapp3.1\BasicExamples.pdb
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.csproj.AssemblyReference.cache
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.AssemblyInfoInputs.cache
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.AssemblyInfo.cs
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.csproj.CoreCompileInputs.cache
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.dll
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.pdb
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Debug\netcoreapp3.1\BasicExamples.genruntimeconfig.cache

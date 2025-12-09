@@ -1,0 +1,3 @@
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Release\netcoreapp3.1\BasicExamples.AssemblyInfoInputs.cache
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Release\netcoreapp3.1\BasicExamples.AssemblyInfo.cs
+C:\Users\ayber\source\repos\BasicExamples\BasicExamples\obj\Release\netcoreapp3.1\BasicExamples.csproj.CoreCompileInputs.cache
